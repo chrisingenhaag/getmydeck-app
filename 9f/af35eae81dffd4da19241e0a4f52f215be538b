@@ -1,0 +1,19 @@
+package-lock.json
+  s_bc59e708d23c76::t_fbc9f2a459361f 3269-3271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9faf35eae81dffd4da19241e0a4f52f215be538b",
+  "prompts": {},
+  "sessions": {
+    "s_bc59e708d23c76": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea6e65b0-4d24-42dc-8f37-d447cfbaf177",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Christian Ingenhaag <christian.ingenhaag@googlemail.com>"
+    }
+  }
+}
